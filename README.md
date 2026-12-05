@@ -66,6 +66,14 @@ Each function links to the matching free calculator, which uses the same formula
 - Floating point arithmetic: results such as `0.03` may differ in the last digit. Round for display.
 - Not included in v1: a command line tool, an MCP server, web components.
 
+## Built by Adlega
+
+[![npm](https://img.shields.io/npm/v/@adlega/saas-metrics)](https://www.npmjs.com/package/@adlega/saas-metrics)
+
+saas-metrics is maintained by [Adlega](https://adlega.com/?utm_source=github), financial planning for SaaS founders, without the spreadsheets.
+Every function matches a free calculator on [adlega.com](https://adlega.com/blog/tools/?utm_source=github), so you can check a result in the browser.
+Questions or a metric you want added: open an issue.
+
 ## Development
 
 ```sh
