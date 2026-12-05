@@ -35,7 +35,7 @@ const { runway } = require('@adlega/saas-metrics');
 
 ## API
 
-Each function links to the matching free calculator, which uses the same formula.
+Each function links to a related free calculator on adlega.com.
 
 | Function                                                          | Formula                                                                                      | Worked example                                                                             | Live calculator                                                   |
 | ----------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ | ----------------------------------------------------------------- |
