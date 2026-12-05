@@ -4,6 +4,9 @@ Thanks for helping. This library stays small: pure functions, zero runtime depen
 
 ## Setup
 
+The development toolchain needs Node 22.18 or newer. The published package itself supports
+Node 18 and newer; CI loads the built package on Node 18 and 20.
+
 ```sh
 npm ci
 npm run lint && npm run typecheck && npm test
