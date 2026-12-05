@@ -1,3 +1,5 @@
+<a href="https://adlega.com/"><img src="https://raw.githubusercontent.com/adlega/saas-metrics/main/.github/logo.png" alt="Adlega" width="72" height="72" align="right"></a>
+
 # @adlega/saas-metrics
 
 Pure, typed SaaS metric functions with zero runtime dependencies: churn, NRR and GRR, LTV, CAC, CAC payback,
