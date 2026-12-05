@@ -71,7 +71,7 @@ Each function links to the matching free calculator, which uses the same formula
 [![npm](https://img.shields.io/npm/v/@adlega/saas-metrics)](https://www.npmjs.com/package/@adlega/saas-metrics)
 
 saas-metrics is maintained by [Adlega](https://adlega.com/?utm_source=github), financial planning for SaaS founders, without the spreadsheets.
-The churn, retention, LTV, CAC payback, burn, runway, burn multiple, magic number, quick ratio and Rule of 40 functions use the same formulas as the free calculators on [adlega.com](https://adlega.com/blog/tools/?utm_source=github), so you can check a result in the browser.
+Free calculators for these metrics are on [adlega.com](https://adlega.com/blog/tools/?utm_source=github).
 Questions or a metric you want added: open an issue.
 
 ## Development
