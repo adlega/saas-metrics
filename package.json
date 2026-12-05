@@ -1,0 +1,77 @@
+{
+  "name": "@adlega/saas-metrics",
+  "version": "0.1.0",
+  "description": "Pure, typed SaaS metric functions: churn, NRR/GRR, LTV, CAC, payback, burn, runway, burn multiple, magic number, quick ratio, Rule of 40. Zero dependencies.",
+  "keywords": [
+    "saas",
+    "metrics",
+    "churn",
+    "nrr",
+    "grr",
+    "ltv",
+    "cac",
+    "runway",
+    "burn-multiple",
+    "magic-number",
+    "rule-of-40",
+    "arr",
+    "mrr",
+    "typescript"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adlega/saas-metrics.git"
+  },
+  "bugs": {
+    "url": "https://github.com/adlega/saas-metrics/issues"
+  },
+  "homepage": "https://github.com/adlega/saas-metrics#readme",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
+    "pretest": "npm run build",
+    "test": "vitest run --coverage",
+    "prepublishOnly": "npm run lint && npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@types/node": "^18.19.130",
+    "@vitest/coverage-v8": "^2.1.8",
+    "eslint": "^9.17.0",
+    "prettier": "^3.4.2",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.18.2",
+    "vitest": "^2.1.8"
+  }
+}
